@@ -1,0 +1,17 @@
+{
+  "name": "Shop Manager v5.0 — ApnaSuhil",
+  "short_name": "ShopMgr v5",
+  "description": "Stock, GST Billing, IMEI Mapping, Service Jobs & GPS Attendance",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231e3a8a'/%3E%3Ctext x='96' y='125' font-size='96' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='bold'%3EAS%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
